@@ -3,6 +3,6 @@
 
 ### Welcome to the League of Legend Minecraft Mod wiki!
 
-[Items](https://github.com/ClemsonJames/LoLMinecraftMod/wiki/items)
+[Items](https://github.com/ClemsonJames/LoLMinecraftMod/wiki/Items)
 
 [Crafting Recipes](https://github.com/ClemsonJames/LoLMinecraftMod/wiki/Crafting-Recipes)
