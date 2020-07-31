@@ -5,4 +5,4 @@
 
 [Items](https://github.com/ClemsonJames/LoLMinecraftMod/wiki/items)
 
-[Crafting Recipes](https://github.com/ClemsonJames/LoLMinecraftMod/wiki/crafting_recipes)
+[Crafting Recipes](https://github.com/ClemsonJames/LoLMinecraftMod/wiki/Crafting-Recipes)
